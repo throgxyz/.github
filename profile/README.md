@@ -1,16 +1,16 @@
-# Throg
+<p align="center">
+  <img src="assets/throgxyz-banner-minimal.png" alt="throgxyz" width="100%">
+</p>
 
-**Rust tooling for Web3 infrastructure** — SDKs, indexers, and Agent Skills for blockchain development.
+**Building reliable infrastructure for blockchain.**
 
 ## Projects
 
-- **[tronz](https://github.com/throgxyz/tronz)** — Async-first Rust SDK for TRON, inspired by [alloy](https://github.com/alloy-rs/alloy).
-- **[tronz-skills](https://github.com/throgxyz/tronz-skills)** — Agent Skills (SKILL.md) that teach AI coding agents to build with tronz: providers, TRC20, contracts, staking, events.
-- **[examples](https://github.com/throgxyz/examples)** — End-to-end example projects built with tronz.
+- **[tronz](https://github.com/throgxyz/tronz)** — An async-first Rust SDK for TRON, inspired by [alloy](https://github.com/alloy-rs/alloy).
+- **[tronz-skills](https://github.com/throgxyz/tronz-skills)** — Agent Skills for building with tronz, covering providers, TRC20, contracts, staking, and events.
+- **[examples](https://github.com/throgxyz/examples)** — End-to-end examples built with tronz.
 
-`tronz` is on [crates.io](https://crates.io/crates/tronz).
+New to Throg? Start with **[tronz](https://github.com/throgxyz/tronz)**, available on [crates.io](https://crates.io/crates/tronz).
 
-New here? Start with **[tronz](https://github.com/throgxyz/tronz)**.
-> [!WARNING]
-> The `tronz-skills/` and `examples/` directories are a work in progress and may not reflect the latest `tronz` API.
-> If something doesn't compile, check the crate docs on [docs.rs](https://docs.rs/tronz) as the source of truth.
+> [!NOTE]
+> `tronz-skills` and `examples` are evolving alongside `tronz`. For the latest API, refer to the [tronz documentation](https://docs.rs/tronz).
