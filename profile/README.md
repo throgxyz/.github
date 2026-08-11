@@ -5,9 +5,8 @@
 **Building reliable blockchain infrastructure and developer tools.**
 
 ## Projects
-
+<!--* **[tvm-rs](https://github.com/throgxyz/tvm-rs)** — A Rust implementation of the TRON Virtual Machine, focused on compatibility, correctness, and performance.!-->
 * **[tronz](https://github.com/throgxyz/tronz)** — An idiomatic, async-first Rust SDK for TRON, inspired by [alloy](https://github.com/alloy-rs/alloy).
-* **[tvm-rs](https://github.com/throgxyz/tvm-rs)** — A Rust implementation of the TRON Virtual Machine, focused on compatibility, correctness, and performance.
 * **[mjolnir](https://github.com/throgxyz/mjolnir)** — A script-friendly developer CLI powered by tronz.
 * **[examples](https://github.com/throgxyz/examples)** — End-to-end examples built with tronz.
 
