@@ -1,6 +1,6 @@
-<p align="center">
+<!-- <p align="center">
   <img src="assets/throgxyz-banner-minimal.png" alt="throgxyz" width="100%">
-</p>
+</p> -->
 
 **Building reliable blockchain infrastructure and developer tools.**
 
